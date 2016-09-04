@@ -6,7 +6,8 @@ Gotchas:
 instead of
 `DoubleMatrix(std::size_t rows, std::size_t columns, double[] _values`
 * Constructors, functions and method can only be overridden by number of arguments, NOT by arguments type
- `void DoubleMatrix(long rows, long columns, double[] _values);`
+ `void DoubleMatrix(long rows, long columns, int value);`
 as far as the WebIDL glue code generator is concerned, is the same as
 `void DoubleMatrix(long rows, long columns, double value);`
 and therefore an error will occur during the generation of the glue code.
+* Passing and returning arrays is not supported
